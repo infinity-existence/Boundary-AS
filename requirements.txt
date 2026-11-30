@@ -1,0 +1,5 @@
+numpy==2.2.6
+scipy==1.16.3
+networkx==2.8.8
+pandas==3.0.2
+matplotlib
